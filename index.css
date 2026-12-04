@@ -1,0 +1,578 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Sora:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Sora:wght@100..800&display=swap');
+
+:root {
+    /* ## Colors */
+
+    --White: hsl(0, 0%, 100%);
+    --Black: hsl(0, 0%, 0%);
+    --Grey-200: hsl(0, 0%, 85%);
+
+    /* ## Typography */
+
+    --Font-size: 15px;
+
+    /* ### Fonts */
+
+    --font-alata: "Alata", sans-serif;
+    --font-josefin: "Josefin Sans", sans-serif;
+
+    /* - Family: [Alata](https://fonts.google.com/specimen/Alata) - Weight: 400 */
+    /* - Family: [Josefin Sans](https://fonts.google.com/specimen/Josefin+Sans) - Weight: 300 */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100dvh;
+    box-sizing: border-box;
+    line-height: 1.5;
+    font-style: normal;
+}
+
+.container {
+    background-image: url("/images/desktop/image-hero.jpg");
+    background-position: top;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+a {
+    text-decoration: none;
+}
+
+a,
+.art-2-para,
+.reg {
+    font-family: var(--font-josefin);
+}
+
+.hero-head,
+.art-2-head,
+.art-3-head,
+button,
+.box-head {
+    font-family: var(--font-alata);
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+a,
+button,
+.hero-head,
+.box-head {
+    color: var(--White);
+}
+
+.art-2-head,
+.art-3-head {
+    color: var(--Black);
+}
+
+.art-2-para,
+.reg {
+    color: var(--Grey-200);
+}
+
+.header {
+    height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 45px 170px 0 170px;
+}
+
+.logo {
+    height: 40px;
+}
+
+.nav-grp {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    list-style: none;
+}
+
+.nav-a {
+    font-size: 24px;
+    position: relative;
+    cursor: pointer;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.nav-a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background-color: var(--White);
+    transition: width 0.3s ease;
+}
+
+.nav-a:hover::after {
+    width: 100%;
+}
+
+.art-1 {
+    height: 580px;
+    padding: 50px 170px;
+}
+
+.hero-head {
+    font-size: 75px;
+    width: 710px;
+    letter-spacing: 12px;
+    padding: 15px 35px;
+    border: 2px solid var(--White);
+}
+
+.art-2 {
+    height: 510px;
+    padding: 0 175px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.art-2-left {
+    background-image: url("/images/desktop/image-interactive.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 60%;
+    height: 520px;
+}
+
+.art-2-right {
+    margin-left: -150px;
+    padding: 100px 0 0 149px;
+    background-color: var(--White);
+    width: 40%;
+}
+
+.art-2-head {
+    font-size: 45px;
+    letter-spacing: 5px;
+}
+
+.art-2-para {
+    font-size: 18px;
+    color: dimgrey;
+}
+
+.art-3 {
+    margin-top: 100px;
+    padding: 0 175px;
+}
+
+.art-3-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.art-3-head {
+    font-size: 45px;
+    letter-spacing: 5px;
+}
+
+.see-all-btn {
+    height: 35px;
+    font-size: 14px;
+    letter-spacing: 5px;
+    width: 115px;
+    color: var(--Black);
+    background-color: var(--White);
+    border: 2px solid var(--Black);
+    cursor: pointer;
+}
+
+.see-all-btn:hover {
+    color: var(--White);
+    background-color: var(--Black);
+}
+
+.art-3-grid {
+    height: 950px;
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: repeat(4, 256px);
+    column-gap: 50px;
+    row-gap: 25px;
+}
+
+.ham-menu-btn,
+.art-3-bottom {
+    display: none;
+}
+
+.box-1,
+.box-2,
+.box-3,
+.box-4,
+.box-5,
+.box-6,
+.box-7,
+.box-8 {
+    position: relative;
+    display: inline-block;
+    background-position: top;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.box-1 {
+    background-image: url("/images/desktop/image-deep-earth.jpg");
+}
+
+.box-2 {
+    background-image: url("/images/desktop/image-night-arcade.jpg");
+}
+
+.box-3 {
+    background-image: url("/images/desktop/image-soccer-team.jpg");
+}
+
+.box-4 {
+    background-image: url("/images/desktop/image-grid.jpg");
+}
+
+.box-5 {
+    background-image: url("/images/desktop/image-from-above.jpg");
+}
+
+.box-6 {
+    background-image: url("/images/desktop/image-pocket-borealis.jpg");
+}
+
+.box-7 {
+    background-image: url("/images/desktop/image-curiosity.jpg");
+}
+
+.box-8 {
+    background-image: url("/images/desktop/image-fisheye.jpg");
+}
+
+.box-head {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 28px;
+    letter-spacing: 5px;
+    padding: 326px 50px 40px 30px;
+    transition: all 0.3s ease;
+}
+
+.box-head:hover {
+    color: var(--Black);
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.footer {
+    background-color: var(--Black);
+    margin-top: 80px;
+    height: 100px;
+    padding: 30px 175px;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    flex-direction: row;
+}
+
+.foot-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.foot-bottom {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.foot-icon-grp {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 25px;
+}
+
+.icons {
+    padding-bottom: 5px;
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+}
+
+.icons::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--White);
+    transition: width 0.3s ease;
+}
+
+.icons:hover::after {
+    width: 100%;
+}
+
+.foot-nav a {
+    font-size: 18px;
+    padding-right: 20px;
+    padding-bottom: 5px;
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+}
+
+.foot-nav a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    width: 0;
+    background-color: var(--White);
+    transition: width 0.3s ease;
+}
+
+.foot-nav a:hover::after {
+    width: 70%;
+}
+
+@media(max-width:426px) {
+    .container {
+        background-image: url("/images/mobile/image-hero.jpg");
+    }
+
+    .header {
+        height: 60px;
+        padding: 20px;
+    }
+
+    .logo {
+        height: 20px;
+    }
+
+    .ham-menu-btn {
+        display: inline-block;
+        position: relative;
+        background-color: transparent;
+        border: none;
+        width: 25px;
+        height: 25px;
+        cursor: pointer;
+        height: 20px;
+        width: 20px;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        min-height: 100vh;
+        background-color: black;
+        overflow: hidden;
+        content: "";
+        transition: all 0.3s ease-in;
+    }
+
+    .navbar.active {
+        display: block;
+    }
+
+    .nav-grp {
+        flex-direction: column;
+        gap: 15px;
+        padding: 130px 25px;
+        align-items: flex-start;
+        font-style: var(--font-alata);
+        text-transform: uppercase;
+    }
+
+    .nav-a {
+        letter-spacing: 5px;
+    }
+
+    .vr-img {
+        display: none;
+    }
+
+    .brand {
+        padding-top: 7px;
+    }
+
+    .brand,
+    .ham-menu-btn {
+        z-index: 10;
+    }
+
+    .art-1 {
+        height: 310px;
+        padding: 120px 20px;
+    }
+
+    .hero-head {
+        font-size: 24px;
+        padding: 10px;
+        line-height: 1.4;
+        width: auto;
+    }
+
+    .art-2 {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+        padding: 0 20px;
+    }
+
+    .art-2-left {
+        height: 260px;
+        width: 280px;
+        background-image: url("/images/mobile/image-interactive.jpg");
+        background-position: top;
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+
+    .art-2-right {
+        padding: 0 25px;
+        margin-left: 0;
+        width: auto;
+    }
+
+    .art-2-head {
+        font-size: 20px;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .art-2-para {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .art-3 {
+        margin-top: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0 25px;
+    }
+
+    .art-3-head {
+        font-size: 20px;
+    }
+
+    .see-all-btn {
+        display: none;
+    }
+
+    .art-3-grid {
+        height: 1000px;
+        grid-template-columns: repeat(1, 280px);
+        gap: 0;
+    }
+
+    .box-1 {
+        background-image: url("/images/mobile/image-deep-earth.jpg");
+    }
+
+    .box-2 {
+        background-image: url("/images/mobile/image-night-arcade.jpg");
+    }
+
+    .box-3 {
+        background-image: url("/images/mobile/image-soccer-team.jpg");
+    }
+
+    .box-4 {
+        background-image: url("/images/mobile/image-grid.jpg");
+    }
+
+    .box-5 {
+        background-image: url("/images/mobile/image-from-above.jpg");
+    }
+
+    .box-6 {
+        background-image: url("/images/mobile/image-pocket-borealis.jpg");
+    }
+
+    .box-7 {
+        background-image: url("/images/mobile/image-curiosity.jpg");
+    }
+
+    .box-8 {
+        background-image: url("/images/mobile/image-fisheye.jpg");
+    }
+
+    .box-head {
+        padding: 32px 125px 21px 10px;
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .art-3-bottom {
+        display: block;
+        margin-top: 20px;
+    }
+
+    .see-all-btn-down {
+        height: 35px;
+        font-size: 14px;
+        letter-spacing: 5px;
+        width: 115px;
+        color: var(--Black);
+        background-color: var(--White);
+        border: 2px solid var(--Black);
+        cursor: pointer;
+    }
+
+    .footer {
+        height: 360px;
+        padding: 50px 25px;
+        margin-top: 40px;
+        justify-content: flex-start;
+        flex-direction: column;
+    }
+
+    .foot-top {
+        align-items: center;
+    }
+
+    .foot-logo {
+        height: 25px;
+        margin-bottom: 15px;
+    }
+
+    .foot-nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        gap: 15px;
+    }
+
+    .foot-bottom {
+        align-items: center;
+        gap: 15px;
+    }
+
+    .reg {
+        font-size: 14px;
+    }
+}

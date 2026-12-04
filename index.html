@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+    <title>Loopstudios landing page</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+
+            <div class="brand">
+                <img class="logo" src="/images/logo.svg" alt="logo">
+            </div>
+
+            <!-- <button id="ham-menu-btn" class="ham-menu-btn"> -->
+            <img id="ham-menu-btn" class="ham-menu-btn" src="/images/icon-hamburger.svg" alt="hamburger">
+            <!-- </button> -->
+
+            <nav id="navbar" class="navbar">
+                <ul class="nav-grp">
+                    <li class="nav-li">
+                        <a class="nav-a" href="#">About</a>
+                    </li>
+                    <li class="nav-li">
+                        <a class="nav-a" href="#">Careers</a>
+                    </li>
+                    <li class="nav-li">
+                        <a class="nav-a" href="#">Events</a>
+                    </li>
+                    <li class="nav-li">
+                        <a class="nav-a" href="#">Products</a>
+                    </li>
+                    <li class="nav-li">
+                        <a class="nav-a" href="#">Support</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <article class="art-1">
+            <h1 class="hero-head">Immersive experiences that deliver</h1>
+        </article>
+
+        <article class="art-2">
+
+            <div class="art-2-left">
+                <!-- <img class="vr-img" src="/images/desktop/image-interactive.jpg" alt="interactive"> -->
+            </div>
+
+            <div class="art-2-right">
+                <h3 class="art-2-head">The leader in interactive VR</h3>
+                <p class="art-2-para">Founded in 2011, Loopstudios has been producing world-class virtual reality
+                    projects for some of the best companies around the globe. Our award-winning
+                    creations have transformed businesses through digital experiences that bind
+                    to their brand.
+                </p>
+            </div>
+
+        </article>
+
+        <article class="art-3">
+
+            <div class="art-3-top">
+                <h3 class="art-3-head">Our creations</h3>
+                <button class="see-all-btn">See all</button>
+            </div>
+
+            <div class="art-3-grid">
+                <div class="box-1">
+                    <!-- <img class="box-img" src="/images/desktop/image-deep-earth.jpg" alt="deep-earth"> -->
+                    <div class="box-head">Deep earth</div>
+                </div>
+                <div class="box-2">
+                    <!-- <img class="box-img" src="/images/desktop/image-night-arcade.jpg" alt="night-arcade"> -->
+                    <div class="box-head">Night arcade</div>
+                </div>
+                <div class="box-3">
+                    <!-- <img class="box-img" src="/images/desktop/image-soccer-team.jpg" alt="soccer-team"> -->
+                    <div class="box-head">Soccer team VR</div>
+                </div>
+                <div class="box-4">
+                    <!-- <img class="box-img" src="/images/desktop/image-grid.jpg" alt="grid"> -->
+                    <div class="box-head">The &nbsp;&nbsp;&nbsp;&nbsp; grid</div>
+                </div>
+                <div class="box-5">
+                    <!-- <img class="box-img" src="/images/desktop/image-from-above.jpg" alt="from-above"> -->
+                    <div class="box-head">From up above VR</div>
+                </div>
+                <div class="box-6">
+                    <!-- <img class="box-img" src="/images/desktop/image-pocket-borealis.jpg" alt="pocket-borealis"> -->
+                    <div class="box-head">Pocket borealis</div>
+                </div>
+                <div class="box-7">
+                    <!-- <img class="box-img" src="/images/desktop/image-curiosity.jpg" alt="image-curiosity"> -->
+                    <div class="box-head">The curiosity</div>
+                </div>
+                <div class="box-8">
+                    <!-- <img class="box-img" src="/images/desktop/image-fisheye.jpg" alt="fisheye"> -->
+                    <div class="box-head">Make it fisheye</div>
+                </div>
+            </div>
+
+            <div class="art-3-bottom">
+                <button class="see-all-btn-down">See all</button>
+            </div>
+
+        </article>
+
+        <footer class="footer">
+
+            <div class="foot-top">
+                <div class="foot-logo-cont">
+                    <img class="foot-logo" src="/images/logo.svg" alt="footer-logo">
+                </div>
+                <div class="foot-nav">
+                    <a href="">About</a>
+                    <a href="">Careers</a>
+                    <a href="">Events</a>
+                    <a href="">Products</a>
+                    <a href="">Support</a>
+                </div>
+            </div>
+
+            <div class="foot-bottom">
+
+                <div class="foot-icon-grp">
+                    <a href="#" class="icons">
+                        <img src="/images/icon-facebook.svg" alt="facebook">
+                    </a>
+                    <a href="#" class="icons">
+                        <img src="/images/icon-twitter.svg" alt="twitter">
+                    </a>
+                    <a href="#" class="icons">
+                        <img src="/images/icon-pinterest.svg" alt="pinterest">
+                    </a>
+                    <a href="#" class="icons">
+                        <img src="/images/icon-instagram.svg" alt="instagram">
+                    </a>
+                </div>
+                <div class="reg">© 2021 Loopstudios. All rights reserved.</div>
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script>
+        const menuClickElement = document.getElementById("ham-menu-btn");
+        const navElement = document.getElementById("navbar");
+
+        menuClickElement.addEventListener("click", () => {
+            navElement.classList.toggle("active");
+
+            if (navElement.classList.contains("active")) {
+                menuClickElement.src = "/images/icon-close.svg";
+            } else {
+                menuClickElement.src = "/images/icon-hamburger.svg";
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>
